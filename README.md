@@ -2,11 +2,11 @@ Legans-8
 
 Developer in Training | Content Strategist
 
-As a first-semester Digital Creation student, I am focused on transforming creative concepts into functional solutions. My profile combines web development with modern content creation and workflow optimization using emerging technologies.
+As a Second-semester Digital Creation student, I am focused on transforming creative concepts into functional solutions. My profile combines web development with modern content creation and workflow optimization using emerging technologies.
 
 Areas of Study:
 
-Web Development: Site architecture using HTML and fundamental interface design.
+Web Development: Site architecture using HTML,CSS,JavaScrip and fundamental interface design.
 
 Branding: Building visual identity and comprehensive brand guidelines.
 
